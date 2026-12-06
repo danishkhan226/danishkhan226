@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preview - danishkhan226 README</title>
+<style>
+:root{--bg:#0d1117;--fg:#e6edf3;--mut:#8b949e;--bd:#30363d;--card:#161b22;--lk:#4493f8}
+body.light{--bg:#ffffff;--fg:#1f2328;--mut:#59636e;--bd:#d1d9e0;--card:#f6f8fa;--lk:#0969da}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--bd);font-size:14px}
+.bar button{background:var(--bg);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:5px 12px;cursor:pointer}.bar button[aria-pressed=true]{border-color:var(--lk);color:var(--lk)}
+.bar span{color:var(--mut)}
+.wrap{margin:24px auto;width:min(100%,var(--w,830px));padding:0 16px}
+.readme{border:1px solid var(--bd);border-radius:6px;padding:24px 16px}
+.readme p{margin:0 0 16px}.readme img{max-width:100%;height:auto;display:block}a{color:var(--lk);text-decoration:none}a:hover{text-decoration:underline}
+h2{border-bottom:1px solid var(--bd);padding-bottom:.3em;margin:24px 0 16px;font-size:1.5em}
+table{border-collapse:collapse;width:100%;display:block;overflow:auto;margin-bottom:16px}th,td{border:1px solid var(--bd);padding:6px 13px;text-align:left;vertical-align:top}tr:nth-child(2n){background:var(--card)}
+.path{color:var(--mut);font-size:13px;margin:0 0 8px}
+</style></head><body>
+<div class="bar"><span>Preview of github.com/danishkhan226</span>
+<button id="t" aria-pressed="false">Light page</button><button id="w" aria-pressed="false">Mobile width</button>
+<span>Images load from ./assets/ with ?v=1, exactly like README.md.</span></div>
+<div class="wrap" id="wrap"><p class="path">danishkhan226 / README.md</p><div class="readme">
+<p><img src="./assets/hero.svg?v=1" alt="Danish Khan - MERN Full Stack Developer"></p>
+<p><strong>MERN Full Stack Developer</strong> · React.js Developer · Node.js Backend Developer</p>
+<p><img src="./assets/about-life.svg?v=1" alt="About Danish Khan"></p>
+<p><img src="./assets/stack.svg?v=1" alt="Tech stack"></p>
+<h2>Projects</h2>
+<table><thead><tr><th>Project</th><th>About</th><th>Links</th></tr></thead><tbody>
+<tr><td><strong>QualiDuck</strong></td><td>A data quality profiling platform designed to identify missing values, duplicate records, inconsistent data and other dataset quality issues.</td><td><a href="https://qualiduck.vercel.app/">View live project</a></td></tr>
+<tr><td><strong>CampusGig</strong></td><td>A student-focused freelance marketplace connecting students with services and opportunities. Built using React, Node.js, Express.js and MongoDB.</td><td><a href="https://campusgig-frontend-liard.vercel.app/">View live project</a> · <a href="https://github.com/danishkhan226/CampusGig">GitHub repo</a></td></tr>
+<tr><td><strong>AI-Powered Resume Analyser</strong></td><td>An AI-powered application that analyses resumes and provides useful feedback to help improve resume quality and job relevance.</td><td><a href="https://ai-resume-analyser-client-orcin.vercel.app/">View live project</a> · <a href="https://github.com/danishkhan226/AI-powered-resume-analyser">GitHub repo</a></td></tr></tbody></table>
+<p><img src="./assets/id-dashboard.svg?v=1" alt="Developer ID"></p>
+<p><img src="./assets/connect.svg?v=1" alt="Let's connect"></p>
+<p><a href="https://github.com/danishkhan226">GitHub</a> · <a href="https://www.linkedin.com/in/danish-khan-508400235/">LinkedIn</a> · <a href="https://www.instagram.com/void_dnxsh_/">Instagram</a> · <a href="mailto:danishkhan120304@gmail.com">Email</a></p>
+</div></div>
+<script>
+const b=document.body,w=document.getElementById('wrap');
+t.onclick=()=>{b.classList.toggle('light');t.setAttribute('aria-pressed',b.classList.contains('light'));t.textContent=b.classList.contains('light')?'Dark page':'Light page'};
+document.getElementById('w').onclick=e=>{const m=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',m);w.style.setProperty('--w',m?'390px':'830px');e.target.textContent=m?'Desktop width':'Mobile width'};
+</script></body></html>
